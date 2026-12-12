@@ -9,6 +9,7 @@ I was born on 21.12.2000 and i live in Georgien, in the city of Ozurgeti.
 I am studying at 10x and i had 2 online courses.
 My favourite number is 7.
 
+
 typeof
 
 string
