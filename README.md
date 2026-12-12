@@ -1,7 +1,7 @@
 # hw02-profile
 Hi, I am Eka Bakanidze and I am 25 years old.
 I was born on 21.12.2000 and I live in Georgien, in the city of Ozurgeti.
-I am styling at 10x and I had 2 online courses.
+I am studying at 10x and I had 2 online courses.
 My favourite number is 3.
 
 Hi, I am Eka Bakanidze and I am 25 years old.
