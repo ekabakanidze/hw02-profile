@@ -2,7 +2,7 @@
 const firstName = "Eka";
 const lastName = "Bakanidze";
 let age = 25
-const birthdayYahr = "21.12.2000";
+const birthDate = "21.12.2000";
 let livePlace = "Germany";
 livePlace = "Georgien";
 const city = "Ozurgeti";
@@ -16,7 +16,7 @@ let score;
 
 //my variables 
 console.log (`Hi, i am ${firstName} ${lastName} and i am ${age} years old.`);
-console.log(`I was born on ${birthdayYahr} and i live in ${livePlace}, in the city of ${city}.`);
+console.log(`I was born on ${birthDate} and i live in ${livePlace}, in the city of ${city}.`);
 console.log (`I am studying at ${studyingPlace} and i had ${onlineKurse} online courses.`);
 console.log(`My favourite number is ${favouriteNumber}.`);
 
